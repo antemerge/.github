@@ -1,4 +1,3 @@
-```markdown
 # Security Policy
 
 Security is a core requirement of AnteMerge because the platform may process source code, repository metadata, pull request content, webhook payloads, and integration credentials.
