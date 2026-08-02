@@ -1,0 +1,12 @@
+```text
+# Default ownership
+* @antemerge/maintainers
+
+# Repository governance
+/.github/ @antemerge/maintainers
+/CODEOWNERS @antemerge/maintainers
+/CONTRIBUTING.md @antemerge/maintainers
+/SECURITY.md @antemerge/maintainers
+
+# Architecture and technical documentation
+/docs/ @antemerge/maintainers

@@ -1,0 +1,105 @@
+name: Technical task
+description: Plan internal engineering, maintenance, architecture, or platform work
+title: "chore: "
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What technical result must be achieved?
+      placeholder: Establish...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why is this work needed now?
+      placeholder: This task is required because...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Technical area
+      options:
+        - Go Project Foundation
+        - Git Provider Integration
+        - Review Engine
+        - AI Provider Integration
+        - API
+        - Data and Persistence
+        - Asynchronous Processing
+        - Security
+        - Observability
+        - CI/CD
+        - Infrastructure
+        - Documentation
+        - Repository Governance
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation notes
+      description: Describe the intended approach without over-constraining the solution.
+      placeholder: |
+        - Introduce...
+        - Configure...
+        - Validate...
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Link related issues, decisions, providers, or infrastructure dependencies.
+
+  - type: dropdown
+    id: adr
+    attributes:
+      label: ADR requirement
+      description: Does this task introduce or materially change an architecture decision?
+      options:
+        - No ADR expected
+        - ADR required
+        - Existing ADR must be updated
+        - To be evaluated during implementation
+    validations:
+      required: true
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and security considerations
+      description: Include effects on secrets, permissions, source-code handling, external services, reliability, migrations, or rollback.
+      placeholder: No known risk, or describe risks and mitigations.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: Estimated size
+      options:
+        - XS
+        - S
+        - M
+        - L
+        - XL
+        - Unknown
+    validations:
+      required: true

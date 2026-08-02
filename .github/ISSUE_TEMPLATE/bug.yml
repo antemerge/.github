@@ -1,0 +1,112 @@
+name: Bug
+description: Report reproducible incorrect behavior in AnteMerge
+title: "fix: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not use this form for security vulnerabilities. Follow SECURITY.md and report them privately.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Bug summary
+      description: What is not working?
+      placeholder: AnteMerge fails to...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - GitHub App Authentication
+        - Webhooks
+        - Pull Request Ingestion
+        - Diff and File Processing
+        - Review Engine
+        - AI Integration
+        - Review Results
+        - API
+        - Platform and Deployment
+        - Documentation
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Select the practical impact of the bug.
+      options:
+        - Low - minor issue or workaround available
+        - Medium - important workflow is degraded
+        - High - core workflow is blocked
+        - Critical - widespread outage, data exposure, or destructive behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include branch, commit, deployment environment, Go version, operating system, and relevant provider information.
+      placeholder: |
+        Branch or commit:
+        Environment:
+        Go version:
+        Git provider:
+        Additional details:
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest reliable reproduction.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs and evidence
+      description: Remove credentials, tokens, customer source code, personal data, and other sensitive values before attaching logs.
+      render: shell
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Workaround
+      description: Describe any temporary workaround that is known to work.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I removed secrets, credentials, customer source code, and personal data from this report.
+          required: true
+        - label: This is not a security vulnerability that should be reported privately.
+          required: true
